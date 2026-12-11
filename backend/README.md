@@ -35,7 +35,7 @@ npm install
 npm run dev
 ```
 
-Vite runs at `http://localhost:5173`. The frontend API base defaults to `http://localhost:5000/api`; set `VITE_API_BASE_URL` in the project-root `.env` to override it. The root `.env.example` contains the development default.
+Vite runs at `http://localhost:5173`. The frontend API base defaults to `http://localhost:5000/api` in development and to `https://edutrack-student-assignment-portal.onrender.com/api` in production. Set `VITE_API_URL` to override it; the root `.env.example` contains the development default.
 
 ## API outline
 

@@ -1,4 +1,9 @@
-const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000/api').replace(/\/+$/, '');
+const API_BASE_URL = (
+  import.meta.env.VITE_API_URL ||
+  (import.meta.env.DEV
+    ? 'http://localhost:5000/api'
+    : 'https://edutrack-student-assignment-portal.onrender.com/api')
+).replace(/\/+$/, '');
 const AUTH_KEY = 'edutrack-auth';
 
 export class ApiError extends Error {
