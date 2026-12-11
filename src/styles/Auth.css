@@ -1,0 +1,34 @@
+.auth-page{min-height:100vh;display:grid;grid-template-columns:minmax(300px,.92fr) minmax(420px,1.08fr);background:#fff}
+.auth-aside{background:#162e70;position:relative;overflow:hidden;padding:38px 9%;display:flex;flex-direction:column;color:#fff}
+.auth-aside:before,.auth-aside:after{content:'';position:absolute;border:1px solid rgba(255,255,255,.1);border-radius:50%;width:520px;height:520px;right:-240px;top:10%}.auth-aside:after{width:390px;height:390px;right:-175px;top:19%}
+.auth-brand{display:flex;align-items:center;gap:10px;font:800 19px Manrope,sans-serif;position:relative;z-index:1}.auth-brand .brand-mark{background:rgba(255,255,255,.15)}
+.auth-aside-copy{position:relative;z-index:1;margin:auto 0;max-width:430px}.auth-aside-copy .eyebrow{color:#b4c5f3}.auth-aside-copy h1{font-size:clamp(29px,4vw,47px);line-height:1.15;letter-spacing:-1.7px;margin:13px 0 15px}.auth-aside-copy p{font-size:13px;line-height:1.8;color:#cfdaef;max-width:390px}
+.auth-points{display:grid;gap:14px;margin-top:27px}.auth-point{display:flex;align-items:center;gap:10px;font-size:11px;color:#e3eafa}.auth-point span{width:25px;height:25px;border:1px solid rgba(255,255,255,.2);display:grid;place-items:center;border-radius:7px;color:#b8d5ff}
+.auth-aside-foot{position:relative;z-index:1;color:#aebde0;font-size:10px}
+.auth-main{display:grid;place-items:center;padding:36px 24px;background:#fff}.auth-form-wrap{width:min(100%,390px)}.auth-form-wrap h2{font-size:25px;letter-spacing:-.7px;margin:0 0 7px;color:#1d2b49}.auth-subtitle{font-size:12px;color:#8993a5;margin:0 0 24px}
+.auth-form{display:grid;gap:15px}.auth-form .field{gap:7px}.auth-form .field label{font-size:10px}.auth-form .field input,.auth-form .field select{height:43px}.auth-form .primary-button{height:43px;width:100%;margin-top:3px}
+.auth-inline{display:flex;justify-content:space-between;align-items:center;font-size:10px;color:#7d889c}.auth-switch{text-align:center;color:#8691a3;font-size:11px;margin-top:19px}.auth-switch a{color:var(--navy);font-weight:700}
+.demo-box{background:#f5f8ff;border:1px solid #e6edfb;padding:11px;border-radius:8px;margin-top:19px;font-size:9px;color:#6f7d99;line-height:1.6}.demo-box strong{color:#4b5c80}
+.role-toggle{display:grid;grid-template-columns:1fr 1fr;gap:7px;background:#f4f6fa;padding:4px;border-radius:8px}.role-option{border:0;background:transparent;height:34px;border-radius:6px;color:#7f899b;font-size:11px;font-weight:600}.role-option.selected{background:#fff;color:var(--navy);box-shadow:0 1px 5px rgba(20,35,65,.1)}
+@media(max-width:850px){.auth-page{grid-template-columns:1fr}.auth-aside{display:none}.auth-main{min-height:100vh;padding:28px 20px}.auth-form-wrap{max-width:400px}}
+
+.auth-page{font-family:Inter,Arial,sans-serif;background:#f6f8fc}
+.auth-aside{background:#172554;padding:42px 9%;isolation:isolate}
+.auth-aside:before,.auth-aside:after{border-color:rgba(255,255,255,.08)}
+.auth-aside:after{background:radial-gradient(circle at center,rgba(49,87,213,.2),transparent 68%)}
+.auth-brand{font-family:Inter,Arial,sans-serif;font-size:20px;letter-spacing:-.6px}
+.auth-aside-copy h1{font-family:Inter,Arial,sans-serif;letter-spacing:-1.6px}
+.auth-main{background:#f6f8fc;padding:40px 24px}
+.auth-form-wrap{background:#fff;border:1px solid #e8edf5;border-radius:18px;padding:35px;box-shadow:0 12px 35px rgba(23,37,84,.06)}
+.auth-form-wrap h2{font-family:Inter,Arial,sans-serif;color:#172554;letter-spacing:-.9px;font-size:25px}
+.auth-form .field label{color:#334155}
+.auth-form .field input,.auth-form .field select{border-radius:9px}
+.auth-form .primary-button{border-radius:9px}
+.role-toggle{background:#f3f5fa;border-radius:9px}
+.role-option.selected{color:#3157d5}
+.demo-box{background:#f7f9ff;border-color:#e8edf8;border-radius:10px}
+.password-input .password-toggle{z-index:1}
+.remember-option{display:flex;align-items:center;gap:8px;color:#64748b;font-size:10px;cursor:pointer}
+.remember-option input{width:14px;height:14px;margin:0;accent-color:#3157d5}
+@media(max-width:850px){.auth-main{background:#f6f8fc}.auth-form-wrap{padding:30px}}
+@media(max-width:520px){.auth-main{padding:18px 14px}.auth-form-wrap{padding:24px 20px;border-radius:15px}.auth-form-wrap h2{font-size:23px}}
